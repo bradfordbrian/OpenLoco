@@ -259,6 +259,8 @@ set(OLOCO_SOURCES
     "${CMAKE_CURRENT_SOURCE_DIR}/src/Scenes/IntroScene.h"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/Scenes/TitleScene.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/Scenes/TitleScene.h"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/ScriptBridge.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/ScriptBridge.h"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/Title.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/Tutorial.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/Ui.cpp"

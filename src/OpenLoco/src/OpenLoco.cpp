@@ -1,4 +1,5 @@
 #include "Scenario/Scenario.h"
+#include "ScriptBridge.h"
 #include <algorithm>
 #include <cassert>
 #include <chrono>
@@ -402,6 +403,8 @@ namespace OpenLoco
             EntityTweener::restore();
         }
 
+        ScriptBridge::poll();
+        applyPendingScene();
         updateInput();
         SceneManager::update();
 
