@@ -23,7 +23,7 @@ Newline-delimited JSON over the Unix domain socket: one JSON object per line in,
 ### Supported Operations
 
 - **State queries:** `ping`, `info`, `companies`, `towns`, `industries`, `stations` (optional `owner`), `vehicles` (optional `owner`), `objects` (`type`), `tile` (`tx`, `ty`), `area` (`x0`, `y0`, `x1`, `y1`)
-- **Game commands:** `do` (`cmd`, `args`, optional `dry`) covering track, signals, train stations, roads, road stations, airports, ports, terraforming, vehicles (create, place, orders, start/stop, refit, clone, pickup, sell), loans, and company rename; plus `raw` for direct register-level command invocation
+- **Game commands:** `do` (`cmd`, `args`, optional `dry`) covering track, signals, train stations, roads, road stations, airports, ports, terraforming, vehicles (create, place, orders, start/stop, refit, clone, pickup, sell), plus `clearCrashedVehicle` to remove a crashed train of the player company, loans, and company rename; plus `raw` for direct register-level command invocation
 - **Session & scenario editor control:** `renameCompany`, `setSpeed`, `pause`, `save`, `load`, `startScenario`, `closeWindows`, `editorInit`, `editorOptions`, `editorNext`, `editorGenerate`, `editorSaveScenario`
 
 Coordinates use OpenLoco world units (`32` per tile) or tile coordinates (`tx`/`ty`, `baseZ` where `z = baseZ * 4`).
